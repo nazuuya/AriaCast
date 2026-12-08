@@ -155,7 +155,7 @@ private fun VideoScreen(discovery: DiscoveryManager, initial: Pair<Uri, String>?
                     supportingText = { Text(stringResource(R.string.video_link_hint)) },
                     trailingIcon = { if (link.startsWith("http")) androidx.compose.material3.TextButton(onClick = {
                         video = Uri.parse(link) to if (link.contains(".m3u8")) "application/x-mpegURL" else "video/mp4"
-                    }) { Text("OK") } })
+                    }) { Text(stringResource(R.string.ok)) } })
             }
 
             Text(stringResource(R.string.video_where), style = MaterialTheme.typography.titleMedium)
