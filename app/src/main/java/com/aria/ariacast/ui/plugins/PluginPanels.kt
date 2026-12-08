@@ -24,7 +24,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import com.aria.ariacast.R
 import com.aria.ariacast.plugins.PluginNode
 import com.aria.ariacast.plugins.PluginUiRegistry
 import com.aria.ariacast.ui.KeyValueRow
@@ -88,7 +90,7 @@ fun PluginNodeView(node: PluginNode, onEvent: (String, Any?) -> Unit) {
             var text by remember(node) { mutableStateOf(node.text ?: "") }
             OutlinedTextField(text, { text = it }, label = node.label?.let { { Text(it) } }, placeholder = node.hint?.let { { Text(it) } },
                 singleLine = true, enabled = node.enabled, modifier = Modifier.fillMaxWidth(),
-                trailingIcon = { TextButton(onClick = { node.id?.let { onEvent(it, text) } }) { Text("OK") } })
+                trailingIcon = { TextButton(onClick = { node.id?.let { onEvent(it, text) } }) { Text(stringResource(R.string.ok)) } })
         }
         "image" -> node.url?.let { RemoteImage(it) }
         "divider" -> HorizontalDivider()
