@@ -95,7 +95,7 @@ import com.aria.ariacast.video.VideoCastActivity
 import kotlinx.coroutines.launch
 
 private val languages = listOf(
-    "" to null, "en" to "English", "de" to "Deutsch", "es" to "Español", "fr" to "Français", "it" to "Italiano",
+    "" to null, "en" to "English", "ru" to "Русский", "de" to "Deutsch", "es" to "Español", "fr" to "Français", "it" to "Italiano",
     "nl" to "Nederlands", "pl" to "Polski", "ta" to "தமிழ்", "ja" to "日本語", "zh" to "简体中文",
 )
 
