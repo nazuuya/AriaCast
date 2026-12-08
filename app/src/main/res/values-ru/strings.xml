@@ -21,7 +21,7 @@
     <string name="record_audio_permission_required">Для захвата и передачи звука требуется разрешение на запись аудио.</string>
     <string name="record_audio_permission_permanently_denied">Для захвата и передачи звука AriaCast нужен доступ к микрофону, но он был отклонён. Откройте настройки и предоставьте разрешение.</string>
     <string name="notification_access_required_title">Требуется доступ к уведомлениям</string>
-    <string name="notification_access_required_message">Этот доступ нужен не только для отображения информации о композиции. Некоторые приёмники (например, AriaCast Receiver для Music Assistant) начинают воспроизведение только после того, как AriaCast сообщает о его запуске. Этот сигнал передаётся через доступ к уведомлениям. Без него подключение и передача звука могут выглядеть正常ально, но воспроизведение не начнётся.\n\nЕсли Android показывает сообщение «Настройка сейчас недоступна» или «Ограниченная настройка», откройте Настройки → Приложения → AriaCast, нажмите ⋮ в правом верхнем углу и выберите «Разрешить ограниченные настройки». Это необходимо для приложений, установленных не из Play Маркета. Затем попробуйте включить доступ ещё раз.</string>
+    <string name="notification_access_required_message">Этот доступ нужен не только для отображения информации о композиции. Некоторые приёмники (например, AriaCast Receiver для Music Assistant) начинают воспроизведение только после того, как AriaCast сообщает о его запуске. Этот сигнал передаётся через доступ к уведомлениям. Без него подключение и передача звука могут выглядеть нормально, но воспроизведение не начнётся.\n\nЕсли Android показывает сообщение «Настройка сейчас недоступна» или «Ограниченная настройка», откройте Настройки → Приложения → AriaCast, нажмите ⋮ в правом верхнем углу и выберите «Разрешить ограниченные настройки». Это необходимо для приложений, установленных не из Play Маркета. Затем попробуйте включить доступ ещё раз.</string>
     <string name="open_notification_settings">Открыть настройки</string>
     <string name="select_server_first">Сначала выберите сервер.</string>
     <string name="deep_link_invalid">В ссылке AriaCast отсутствует адрес устройства.</string>
@@ -520,4 +520,50 @@
     <string name="notification_casting_count">Передача на %1$d устройств</string>
     <string name="notification_error">Ошибка подключения</string>
     <string name="notification_sendspin_ready">Готово: %1$s начнёт потоковую передачу при воспроизведении этого входа</string>
+
+    <!-- Сопряжение AirPlay -->
+    <string name="airplay_pin_title">Введите PIN-код AirPlay</string>
+    <string name="airplay_pin_message">Введите код, отображаемый на экране устройства (%1$s)</string>
+    <string name="airplay_password_title">Пароль AirPlay</string>
+    <string name="airplay_password_message">Устройство %1$s защищено паролем. Введите пароль AirPlay.</string>
+    <string name="manage_airplay_pins">Управление PIN-кодами AirPlay</string>
+    <string name="manage_airplay_pins_desc">Управление сохранёнными PIN-кодами сопряжённых устройств AirPlay</string>
+    <string name="no_pins_saved">Сохранённых PIN-кодов нет</string>
+    <string name="edit_pin">Изменить PIN-код</string>
+    <string name="delete_pin">Удалить PIN-код</string>
+    <string name="write_nfc_tag">Записать NFC-метку</string>
+    <string name="write_nfc_tag_desc">Создать метку, которая запускает передачу на устройство при касании</string>
+
+    <!-- Запись NFC-метки -->
+    <string name="nfc_write_host_hint">Имя хоста или IP-адрес</string>
+    <string name="nfc_write_port_hint">Порт (необязательно)</string>
+    <string name="nfc_write_type_label">Протокол</string>
+    <string name="nfc_write_name_hint">Отображаемое имя (необязательно)</string>
+    <string name="nfc_write_wifi_switch">Также подключаться к сети Wi-Fi</string>
+    <string name="nfc_write_ssid_hint">Название сети Wi-Fi (SSID)</string>
+    <string name="nfc_write_pass_hint">Пароль Wi-Fi</string>
+    <string name="nfc_write_status_ready">Укажите устройство выше, затем поднесите телефон к NFC-метке для записи</string>
+    <string name="nfc_write_status_writing">Запись…</string>
+    <string name="nfc_write_status_success">Метка записана — коснитесь её, чтобы начать передачу на %1$s</string>
+    <string name="nfc_not_available">Это устройство не поддерживает NFC</string>
+    <string name="nfc_write_missing_host">Сначала введите имя хоста или IP-адрес</string>
+    <string name="nfc_write_dlna_wifi_conflict">Ссылки DLNA не могут содержать данные Wi-Fi. Для поиска устройства через DLNA телефон уже должен быть подключён к сети.</string>
+    <string name="nfc_write_read_only">Эта метка доступна только для чтения</string>
+    <string name="nfc_write_too_small">На этой метке недостаточно места для ссылки</string>
+    <string name="nfc_write_unsupported_tag">Эта метка не поддерживает запись</string>
+    <string name="nfc_write_failed">Не удалось записать метку. Не двигайте телефон и попробуйте ещё раз.</string>
+
+    <!-- Поиск устройств -->
+    <string name="scan_title">Другие устройства в вашей сети</string>
+    <string name="scan_find">Найти другие устройства</string>
+    <string name="scan_desc">Поиск устройств, на которые AriaCast пока не может передавать звук (Spotify Connect, Alexa, HomeKit и другие), чтобы добавить их в список. Занимает около 8 секунд. Нажмите на результат, чтобы сообщить о нём.</string>
+    <string name="scan_none">Другие устройства не найдены. Некоторые устройства отвечают только тогда, когда включены.</string>
+
+    <!-- Ошибки и отчёты -->
+    <string name="crash_title">Работа AriaCast неожиданно завершилась</string>
+    <string name="crash_share">Поделиться отчётом</string>
+    <string name="crash_close">Закрыть</string>
+    <string name="crash_no_report">Отчёт не был сохранён.</string>
+    <string name="doctor_copied">Отчёт скопирован</string>
+
 </resources>
