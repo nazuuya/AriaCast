@@ -1,6 +1,7 @@
 <div align="center">
 
   <h1>AriaCast for Android</h1>
+  <p><a href="README.ru.md">Русская версия README</a></p>
   <p><b><i>Stream any audio from your Android device to any speaker in your home, or turn it into one.</i></b></p>
 
   <p>
